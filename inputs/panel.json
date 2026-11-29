@@ -1,0 +1,163 @@
+{
+  "base": {
+    "s": {
+      "phase": "A",
+      "sign": 1
+    },
+    "t": {
+      "phase": "B",
+      "sign": 1
+    }
+  },
+  "change": {
+    "slot": "s",
+    "phase": "C",
+    "sign": -1,
+    "when": [
+      4,
+      6
+    ]
+  },
+  "voltages": [
+    {
+      "phase": "A",
+      "span": [
+        2,
+        4
+      ],
+      "value": 3
+    },
+    {
+      "phase": "C",
+      "span": [
+        6,
+        8
+      ],
+      "value": 4
+    },
+    {
+      "phase": "B",
+      "span": [
+        2,
+        8
+      ],
+      "value": 2
+    },
+    {
+      "phase": "C",
+      "span": [
+        4,
+        6
+      ],
+      "value": 4
+    }
+  ],
+  "current": [
+    {
+      "id": "x",
+      "slot": "s",
+      "span": [
+        2,
+        4
+      ],
+      "value": 2
+    },
+    {
+      "id": "y",
+      "slot": "s",
+      "span": [
+        3,
+        7
+      ],
+      "value": 2
+    },
+    {
+      "id": "z",
+      "slot": "s",
+      "span": [
+        6,
+        8
+      ],
+      "value": 2
+    },
+    {
+      "id": "w",
+      "slot": "t",
+      "span": [
+        2,
+        8
+      ],
+      "value": 1
+    },
+    {
+      "id": "v",
+      "slot": "s",
+      "span": [
+        4,
+        6
+      ],
+      "value": 2
+    }
+  ],
+  "linked": [
+    {
+      "job": "J",
+      "needs": [
+        "A",
+        "B",
+        "C"
+      ],
+      "independent": "visual"
+    }
+  ],
+  "events": [
+    [
+      "request",
+      "J"
+    ],
+    [
+      "move",
+      "s"
+    ],
+    [
+      "reading",
+      "y"
+    ],
+    [
+      "confirm",
+      "s",
+      5
+    ],
+    [
+      "verify",
+      "J"
+    ],
+    [
+      "correct",
+      "s",
+      4
+    ],
+    [
+      "verify",
+      "J"
+    ]
+  ],
+  "rangeControl": {
+    "voltage": {
+      "phase": "C",
+      "span": [
+        4,
+        6
+      ],
+      "value": 4
+    },
+    "current": {
+      "slot": "s",
+      "span": [
+        4,
+        6
+      ],
+      "value": 2
+    }
+  }
+}
